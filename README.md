@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/faiss-vector-product-engine/main/assets/readme-banner.svg" alt="FAISS Product Similarity Engine — Category-aware recommendations · Vector search · Python" width="100%" />
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/nyohleonard-nlktech/faiss-vector-product-engine)
+
+</div>
+
 # Category-Partitioned FAISS Product Similarity Engine
 
 **A Streamlit demonstration of category-aware nearest-neighbor product recommendations.**
